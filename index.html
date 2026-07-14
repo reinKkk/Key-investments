@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KEY Investments — Private Investment Firm</title>
+<meta name="description" content="KEY Investments — privāts investīciju uzņēmums ar fokusu uz ilgtermiņa vērtības radīšanu nekustamajā īpašumā un finanšu tirgos.">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header" id="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="logo">
+      <img src="images/logo.svg" alt="Key Investments" class="logo-img">
+    </a>
+
+    <nav class="main-nav" id="main-nav">
+      <a href="#focus" data-i18n="nav.focus"></a>
+      <a href="#about" data-i18n="nav.about"></a>
+      <a href="#portfolio" data-i18n="nav.portfolio"></a>
+      <a href="#contact" data-i18n="nav.contact"></a>
+    </nav>
+
+    <div class="header-actions">
+      <div class="lang-switch" role="group" aria-label="Language switch">
+        <button type="button" data-lang="lv" class="lang-btn is-active">LV</button>
+        <span aria-hidden="true">/</span>
+        <button type="button" data-lang="en" class="lang-btn">EN</button>
+      </div>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="hero-bg" style="background-image:url('images/hero-background.jpg')"></div>
+    <div class="hero-overlay"></div>
+    <div class="container hero-inner">
+      <p class="eyebrow" data-i18n="hero.eyebrow"></p>
+      <h1 data-i18n="hero.headline"></h1>
+      <p class="lead" data-i18n="hero.subheadline"></p>
+      <div class="hero-cta">
+        <a href="#contact" class="btn btn-primary" data-i18n="hero.cta"></a>
+        <a href="#focus" class="btn btn-ghost" data-i18n="hero.cta2"></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- INVESTMENT FOCUS -->
+  <section class="section" id="focus">
+    <div class="container">
+      <p class="eyebrow" data-i18n="focus.eyebrow"></p>
+      <h2 data-i18n="focus.heading"></h2>
+      <p class="section-intro" data-i18n="focus.intro"></p>
+
+      <div class="focus-grid">
+        <div class="focus-card">
+          <div class="focus-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6M9 12h.01M15 12h.01M9 8.5h.01M15 8.5h.01" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3 data-i18n="focus.re.title"></h3>
+          <p data-i18n="focus.re.desc"></p>
+        </div>
+        <div class="focus-card">
+          <div class="focus-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M3 3v18h18M7 15l4-5 3 3 5-7" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3 data-i18n="focus.fi.title"></h3>
+          <p data-i18n="focus.fi.desc"></p>
+        </div>
+        <div class="focus-card">
+          <div class="focus-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M12 2 3 6v6c0 5 4 9 9 10 5-1 9-5 9-10V6l-9-4Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><path d="m8.5 12 2.5 2.5 4.5-5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3 data-i18n="focus.crit.title"></h3>
+          <ul class="criteria-list" id="criteria-list"></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section section-alt" id="about">
+    <div class="container about-content">
+      <p class="eyebrow" data-i18n="about.eyebrow"></p>
+      <h2 data-i18n="about.heading"></h2>
+      <p data-i18n="about.p1"></p>
+      <p data-i18n="about.p2"></p>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO -->
+  <section class="section" id="portfolio">
+    <div class="container">
+      <p class="eyebrow" data-i18n="portfolio.eyebrow"></p>
+      <h2 data-i18n="portfolio.heading"></h2>
+      <p class="section-intro" data-i18n="portfolio.intro"></p>
+
+      <div class="stats-bar">
+        <div class="stat"><span class="stat-value">20%</span><span class="stat-label" data-i18n="portfolio.stat1"></span></div>
+        <div class="stat"><span class="stat-value">50%</span><span class="stat-label" data-i18n="portfolio.stat2"></span></div>
+        <div class="stat"><span class="stat-value">30%</span><span class="stat-label" data-i18n="portfolio.stat3"></span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section section-alt" id="contact">
+    <div class="container contact-grid">
+      <div>
+        <p class="eyebrow" data-i18n="contact.eyebrow"></p>
+        <h2 data-i18n="contact.heading"></h2>
+        <p data-i18n="contact.intro"></p>
+
+        <ul class="contact-details">
+          <li>
+            <span class="contact-label" data-i18n="contact.emailLabel"></span>
+            <a href="mailto:info@berg.com.lv">info@berg.com.lv</a>
+          </li>
+          <li>
+            <span class="contact-label" data-i18n="contact.addressLabel"></span>
+            <span>Mārupe, Latvija</span>
+          </li>
+        </ul>
+      </div>
+
+      <form class="contact-form" id="contact-form">
+        <div class="form-row">
+          <label for="cf-name" data-i18n="contact.formName"></label>
+          <input type="text" id="cf-name" name="name" required autocomplete="name">
+        </div>
+        <div class="form-row">
+          <label for="cf-email" data-i18n="contact.formEmail"></label>
+          <input type="email" id="cf-email" name="email" required autocomplete="email">
+        </div>
+        <div class="form-row">
+          <label for="cf-message" data-i18n="contact.formMessage"></label>
+          <textarea id="cf-message" name="message" rows="5" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" data-i18n="contact.formSubmit"></button>
+        <p class="form-note" data-i18n="contact.formNote"></p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-legal">
+      <p class="footer-name">Key Investments SIA</p>
+      <p data-i18n="footer.reg"></p>
+      <p data-i18n="footer.address"></p>
+      <p data-i18n="footer.bank"></p>
+    </div>
+    <p class="footer-rights" data-i18n="footer.rights"></p>
+  </div>
+</footer>
+
+<script src="js/i18n.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
